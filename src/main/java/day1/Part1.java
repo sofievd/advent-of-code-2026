@@ -18,9 +18,9 @@ public class Part1 {
                 .map(Map.Entry::getKey)
                 .toList();
 
-       // sortedList.forEach(System.out::println);
+        // sortedList.forEach(System.out::println);
         int result = 1;
-        for(int i = 0; i< 3; i++){
+        for (int i = 0; i < 3; i++) {
             //int temp = Integer.parseInt(sortedList.get(i));
 
             result *= Integer.parseInt(sortedList.get(i));
